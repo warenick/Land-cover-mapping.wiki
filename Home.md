@@ -17,3 +17,7 @@ Lets start with one-pager wiki and then divide everything into several pages whe
 * [Large storage of relevant links](https://github.com/robmarkcole/satellite-image-deep-learning)
 * [Deep Learning in Remote Sensing: A Comprehensive Review and List of Resources](https://ieeexplore.ieee.org/document/8113128)
 * [Deep Learning for Remote Sensing Data: A Technical Tutorial on the State of the Art](https://ieeexplore.ieee.org/document/7486259)
+
+### Denoising 
+* [DRUNet repo](https://github.com/cszn/DPIR)
+
