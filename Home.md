@@ -23,3 +23,4 @@ Lets start with one-pager wiki and then divide everything into several pages whe
 
 ### Others
 * [Example of multichannel Resnet](https://github.com/akashpalrecha/Resnet-multichannel/blob/master/multichannel_resnet.py)
+* [DeepLab](https://github.com/lukasliebel/dfc2020_baseline)
