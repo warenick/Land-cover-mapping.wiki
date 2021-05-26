@@ -21,3 +21,5 @@ Lets start with one-pager wiki and then divide everything into several pages whe
 ### Denoising 
 * [DRUNet repo](https://github.com/cszn/DPIR)
 
+### Others
+* [Example of multichannel Resnet](https://github.com/akashpalrecha/Resnet-multichannel/blob/master/multichannel_resnet.py)
